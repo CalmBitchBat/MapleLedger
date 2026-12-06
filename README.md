@@ -29,31 +29,6 @@
 
 
 
-
-
-
-
-## ⚖️ 저작권 및 이용 제한 안내 (Copyright & Proprietary License)
-
-```
-Copyright (c) 2026 BitchBat. All rights reserved.
-```
-
-본 소프트웨어 및 관련 문서 일체(소스 코드, 디자인, UI/UX 에셋, 아이콘 및 관련 데이터 포함)는 **저작권자(BitchBat)의 고유한 독점적 지식재산**입니다.
-
-### [경고 및 이용 제한 사항]
-1. **무단 참조 및 모작 금지 (No Reference / No Derivation)**:
-   - 본 프로그램의 소스 코드, 알고리즘, 설계 구조, UI/UX 구조를 무단으로 열람, 복제, 수정, 참조(참고)하여 유사하거나 파생된 프로그램 및 서비스를 개발하는 행위를 **일체 엄격히 금지**합니다.
-2. **역공학 및 추출 금지 (No Reverse Engineering)**:
-   - 본 소프트웨어의 디컴파일, 역어셈블, 리버스 엔지니어링 또는 소스 코드 추출을 시도할 수 없습니다.
-3. **무단 배포 및 재판매 금지 (No Redistribution / Commercial Use)**:
-   - 저작권자의 사전 서면 동의 없이 본 소프트웨어의 전체 또는 일부를 제3자에게 배포, 양도, 대여, 서브라이선스 부여, 판매하거나 상업적 목적으로 활용할 수 없습니다.
-
-**본 조항을 위반할 경우 저작권법, 부정경쟁방지 및 영업비밀보호에 관한 법률 등 관련 법령에 따라 민·형사상의 엄중한 법적 책임이 부과될 수 있습니다.**
-
----
-
 ## 📬 문의 및 커뮤니티
 
 - **제작자 채널**: [https://arca.live/b/bitchbat](https://arca.live/b/bitchbat)
-- **GitHub Repository**: [https://github.com/CalmBitchBat/MapleLedger](https://github.com/CalmBitchBat/MapleLedger)
